@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinTech Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-chart-line"></i>
+                <span>FinDash</span>
+            </div>
+            <div class="user-menu">
+                <i class="fas fa-bell"></i>
+                <div class="user-avatar">
+                    <img src="https://ui-avatars.com/api/?name=John+Doe&background=2563eb&color=fff" alt="User">
+                </div>
+            </div>
+        </header>
+
+        <div class="main-content">
+            <nav class="sidebar">
+                <a href="#" class="nav-item active"><i class="fas fa-home"></i> Dashboard</a>
+                <a href="#" class="nav-item"><i class="fas fa-exchange-alt"></i> Transactions</a>
+                <a href="#" class="nav-item"><i class="fas fa-chart-pie"></i> Analytics</a>
+                <a href="#" class="nav-item"><i class="fas fa-cog"></i> Settings</a>
+            </nav>
+
+            <div class="content">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon" style="background: linear-gradient(135deg, #2563eb, #7c3aed);">
+                            <i class="fas fa-wallet"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>$45,231.89</h3>
+                            <p>Total Balance</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon" style="background: linear-gradient(135deg, #10b981, #34d399);">
+                            <i class="fas fa-arrow-up"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>$12,450</h3>
+                            <p>Monthly Income</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon" style="background: linear-gradient(135deg, #ef4444, #f87171);">
+                            <i class="fas fa-arrow-down"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>$8,320</h3>
+                            <p>Monthly Expenses</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon" style="background: linear-gradient(135deg, #f59e0b, #fbbf24);">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>$24,780</h3>
+                            <p>Investments</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chart-section">
+                    <h2>Income vs Expenses</h2>
+                    <div class="chart-placeholder">
+                        <div class="chart-bar" style="height: 80%; background: #10b981;"></div>
+                        <div class="chart-bar" style="height: 60%; background: #ef4444;"></div>
+                        <div class="chart-bar" style="height: 90%; background: #10b981;"></div>
+                        <div class="chart-bar" style="height: 70%; background: #ef4444;"></div>
+                    </div>
+                </div>
+
+                <div class="transactions">
+                    <h2>Recent Transactions</h2>
+                    <table>
+                        <tr>
+                            <td><i class="fas fa-shopping-cart"></i> Amazon</td>
+                            <td>-$89.99</td>
+                            <td>Today</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fas fa-coffee"></i> Starbucks</td>
+                            <td>-$5.75</td>
+                            <td>Yesterday</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fas fa-money-check-alt"></i> Salary</td>
+                            <td>+$4,200</td>
+                            <td>Apr 12</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
